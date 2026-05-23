@@ -211,7 +211,7 @@
                         <tbody><tr>
                             <td align="right">
                                 <input id="print" type="button" class="noprint btn btn-danger" onclick="return window.print();" value="Print">
-                                <input type="submit" id="close" class="btn btn-info noprint" onclick="return redirectToHome();" value="Close">
+                                <input type="submit" id="close" class="btn btn-info noprint" onclick="window.history.back(); return false;"value="Close">
                                 
                             </td>
                         </tr>
